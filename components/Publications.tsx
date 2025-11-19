@@ -29,7 +29,7 @@ const publications = [
     venue: "EMNLP 2024",
     venueType: "Conference",
     description: "Language models over-rely on token frequency during pre-training, leading to poor generalization for infrequent tokens and anisotropic representations. Our method, Syntactic Smoothing, induces a syntactic prior to improve model performance on rare tokens and reduce anisotropy.",
-    link: "https://arxiv.org/abs/2410.11462v1"
+    link: "https://aclanthology.org/2024.emnlp-main.344/"
   },
   {
     title: "Tending Towards Stability: Convergence Challenges in Small Language Models",
@@ -37,7 +37,7 @@ const publications = [
     venue: "EMNLP Findings 2024",
     venueType: "Conference",
     description: "Smaller language models struggle to converge as efficiently as larger ones, especially in later training stages. Our analysis of the Pythia model suite investigates how the effective rank of parameters impacts convergence dynamics across model sizes.",
-    link: "https://arxiv.org/abs/2410.11451"
+    link: "https://aclanthology.org/2024.findings-emnlp.187/"
   },
   {
     title: "SumTablets: A Transliteration Dataset of Sumerian Tablets",
