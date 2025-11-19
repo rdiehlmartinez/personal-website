@@ -51,7 +51,7 @@ const publications = [
   {
     title: "CLIMB: Curriculum Learning for Infant-inspired Model Building",
     authors: "Richard Diehl Martinez, Hope McGovern, Zebulon Goriely, Christopher Davis, Andrew Caines, Paula Buttery, Lisa Beinborn",
-    venue: "CoNNL 2023 (Best Paper)",
+    venue: "CoNLL 2023 (Best Paper)",
     venueType: "Conference",
     description: "Our CLIMB model, built for the BabyLM Challenge, uses cognitively-inspired curriculum learning to improve small language model training. We explore vocabulary, data, and objective curricula to enhance linguistic generalization capabilities.",
     link: "https://aclanthology.org/2023.conll-babylm.10/"
