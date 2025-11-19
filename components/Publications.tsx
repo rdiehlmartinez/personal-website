@@ -39,14 +39,15 @@ const publications = [
     description: "Smaller language models struggle to converge as efficiently as larger ones, especially in later training stages. Our analysis of the Pythia model suite investigates how the effective rank of parameters impacts convergence dynamics across model sizes.",
     link: "https://aclanthology.org/2024.findings-emnlp.187/"
   },
-  {
-    title: "SumTablets: A Transliteration Dataset of Sumerian Tablets",
-    authors: "Cole Simmons, Richard Diehl Martinez, Dan Jurafsky",
-    venue: "ACL Workshop 2024",
-    venueType: "Workshop",
-    description: "SumTablets offers the largest collection of Unicode glyph–transliteration pairs for Sumerian cuneiform tablets, enabling NLP techniques for transliteration with nearly 7 million glyphs across 91,606 tablets. Released as a Hugging Face Dataset.",
-    link: "https://aclanthology.org/2024.ml4al-1.20/"
-  },
+  // Not published yet
+  // {
+  //   title: "SumTablets: A Transliteration Dataset of Sumerian Tablets",
+  //   authors: "Cole Simmons, Richard Diehl Martinez, Dan Jurafsky",
+  //   venue: "ACL Workshop 2024",
+  //   venueType: "Workshop",
+  //   description: "SumTablets offers the largest collection of Unicode glyph–transliteration pairs for Sumerian cuneiform tablets, enabling NLP techniques for transliteration with nearly 7 million glyphs across 91,606 tablets. Released as a Hugging Face Dataset.",
+  //   link: "https://aclanthology.org/2024.ml4al-1.20/"
+  // },
   {
     title: "CLIMB: Curriculum Learning for Infant-inspired Model Building",
     authors: "Richard Diehl Martinez, Hope McGovern, Zebulon Goriely, Christopher Davis, Andrew Caines, Paula Buttery, Lisa Beinborn",
