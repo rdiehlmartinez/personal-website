@@ -44,6 +44,15 @@ body {
     align-items: center;
     gap: 2rem;
     flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.header-top {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.5rem;
+    margin-left: auto;
 }
 
 .profile-image {
@@ -51,15 +60,24 @@ body {
 }
 
 .profile-photo {
+    width: 110px;
+    height: 110px;
     border-radius: 50%;
     object-fit: cover;
     border: 1px solid var(--border-color);
 }
 
+@media (max-width: 768px) {
+    .profile-photo {
+        width: 85px;
+        height: 85px;
+    }
+}
+
 .social-links {
     display: flex;
-    gap: 0.75rem;
-    flex: 1;
+    gap: 0.5rem;
+    justify-content: space-between;
 }
 
 .social-link {
@@ -82,19 +100,24 @@ body {
 }
 
 .btn-resume {
-    padding: 0.5rem 1rem;
-    background: var(--primary-color);
-    color: white;
+    padding: 0.65rem 1.5rem;
+    background: var(--text-primary);
+    color: var(--background);
+    border: 1px solid var(--text-primary);
     text-decoration: none;
-    border-radius: 6px;
+    border-radius: 4px;
     font-weight: 500;
-    font-size: 0.9rem;
-    transition: var(--transition);
+    font-size: 0.95rem;
+    transition: all 0.2s ease;
+    cursor: pointer;
     white-space: nowrap;
+    text-align: center;
+    display: block;
 }
 
 .btn-resume:hover {
-    background: var(--primary-hover);
+    background: var(--background);
+    color: var(--text-primary);
 }
 
 /* Bio Section */
@@ -304,6 +327,11 @@ body {
         padding: 3rem 1.5rem;
     }
 
+    .header {
+        padding: 0 0 2rem 0;
+        margin-bottom: 2rem;
+    }
+
     .name-title {
         font-size: 1.875rem;
     }
@@ -313,12 +341,50 @@ body {
     }
 
     .header-content {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+    }
+
+    .header-top {
+        display: flex;
         flex-direction: column;
-        text-align: center;
+        align-items: stretch;
+        gap: 0.5rem;
+    }
+
+    .profile-image {
+        order: -1;
     }
 
     .social-links {
+        display: flex;
+        flex-direction: row;
+        gap: 0.5rem;
+        justify-content: space-between;
+    }
+
+    .social-links a {
+        width: 28px;
+        height: 28px;
+        padding: 0;
+        display: flex;
+        align-items: center;
         justify-content: center;
+        flex: 1;
+    }
+
+    .social-links img {
+        width: 16px;
+        height: 16px;
+    }
+
+    .btn-resume {
+        margin: 0;
+        padding: 0.5rem 0.75rem;
+        font-size: 0.75rem;
+        text-align: center;
     }
 
     .bio-text {
@@ -353,6 +419,12 @@ body {
 @media (max-width: 480px) {
     .container {
         padding: 2.5rem 1.25rem;
+        position: relative;
+    }
+
+    .header {
+        padding: 0 0 1.5rem 0;
+        margin-bottom: 1.5rem;
     }
 
     .name-title {
@@ -361,6 +433,32 @@ body {
 
     .section-title {
         font-size: 1.125rem;
+    }
+
+    .profile-photo {
+        width: 70px;
+        height: 70px;
+    }
+
+    .social-links {
+        gap: 0.4rem;
+        justify-content: space-between;
+    }
+
+    .social-links a {
+        width: 22px;
+        height: 22px;
+        flex: 1;
+    }
+    
+    .btn-resume {
+        padding: 0.45rem 0.65rem;
+        font-size: 0.7rem;
+    }
+
+    .social-links img {
+        width: 14px;
+        height: 14px;
     }
 
     .bio-text {
