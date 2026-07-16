@@ -1,17 +1,15 @@
 import type { Metadata } from 'next'
-import { Inter } from 'next/font/google'
 import './globals.css'
-
-const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
   title: 'Richard Diehl Martinez',
-  description: 'Computer Science Ph.D. student at the University of Cambridge researching language models and machine learning.',
-  keywords: ['Richard Diehl Martinez', 'Machine Learning', 'NLP', 'Cambridge', 'Stanford', 'AI Research'],
+  description:
+    'Member of Technical Staff at Samaya AI, host of Pretrained FM, and founder of Pico.',
   authors: [{ name: 'Richard Diehl Martinez' }],
   openGraph: {
     title: 'Richard Diehl Martinez',
-    description: 'Computer Science Ph.D. student at the University of Cambridge',
+    description:
+      'Language models, financial agents, Pretrained FM, and Pico.',
     type: 'website',
   },
 }
@@ -23,8 +21,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className={inter.className}>{children}</body>
+      <body>{children}</body>
     </html>
   )
 }
-
