@@ -35,10 +35,9 @@ export default function Home() {
 
           <div className="copy">
             <p>
-              I currently develop language models and long-horizon agentic
-              systems for financial intelligence at Samaya AI. I believe that
-              finance represents one of the last and most challenging frontiers
-              of AI.
+              I develop language models and long-horizon agentic systems for
+              financial intelligence at Samaya AI. I believe that finance
+              represents one of the last and most challenging frontiers of AI.
             </p>
 
             <p>
@@ -65,7 +64,7 @@ export default function Home() {
               >
                 Pretrained FM
               </a>
-              , a podcast about modern language models, and maintain{' '}
+              , an AI news podcast, and maintain{' '}
               <a
                 href="https://picolm.io"
                 target="_blank"
