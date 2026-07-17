@@ -56,13 +56,13 @@ export default function Home() {
             </p>
 
             <p>
-              I also host{' '}
+              I also co-host the{' '}
               <a
                 href="https://pretrained.fm/"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Pretrained FM
+                Pretrained pod
               </a>
               , an AI news podcast, and maintain{' '}
               <a
